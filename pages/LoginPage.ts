@@ -1,5 +1,5 @@
 import {Page} from '@playwright/test';
-import {Env} from "./frameworkConfig/env";
+import {Env} from "../config/env";
 
 
 export class LoginPage{
